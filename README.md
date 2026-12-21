@@ -1,50 +1,52 @@
-# 悦享播放器 (YuePlayer)
+# YuePlayer
 
-一款简洁、纯粹的 Android 音乐播放器，兼顾**本地无损曲库**与**自建 Navidrome / Subsonic 音乐服务器**。
+English | [简体中文](./README_CN.md)
 
-> **下载安装包**：前往 [Releases 页面](https://github.com/NolanRose412/YuePlayer/releases/latest) 下载最新版 `.apk` 安装。
+A clean, focused Android music player built for both **local lossless music libraries** and **self-hosted Navidrome / Subsonic servers**.
 
----
-
-## 核心特性
-
-- **本地曲库管理**
-  - 支持 Android 系统媒体库与自定义文件夹（SAF）双来源扫描、短音频时长过滤
-  - 自动提取音频内嵌封面与歌词（支持 `.lrc`、`.lyrics.json` 及内嵌标签，自动识别 UTF-8 / UTF-16 / GBK 编码）
-  - 支持歌曲标题、艺术家、专辑与自定义封面编辑，重新扫描不覆盖手动修改
-- **自建 Navidrome / Subsonic 支持**
-  - 支持 HTTPS 及可选局域网 HTTP 连接，采用标准 Token + Salt 认证，密码使用系统密钥库（Android Keystore）加密保存于本机
-  - 支持远程流式播放、边听边缓存、一键全量离线缓存与自定义缓存空间上限
-  - 与本地曲库智能合并去重（本地优先），支持双向歌单同步与星标收藏联动
-- **专辑与歌单**
-  - 自动根据本地歌曲标签聚合专辑，并支持同步 Navidrome 远端专辑
-  - 支持自由新建、编辑自定义专辑与个人歌单
-- **播放与音频体验**
-  - 基于 Media3 (ExoPlayer) 构建，支持均衡器、低音增强、环绕音调节
-  - 支持车载横屏模式与系统媒体会话控制
+> **Download**: Get the latest `.apk` from the [Releases page](https://github.com/NolanRose412/YuePlayer/releases/latest).
 
 ---
 
-## 隐私与安全说明
+## Features
 
-- **纯净无追踪**：GitHub 发布版已彻底移除所有推送 SDK 与开发者自有后台通信，无广告、无数据埋点。
-- **最小化联网**：除连接你自行填写的 Navidrome 服务器以及手动/启动检查 GitHub Releases 更新外，不发起其他网络请求。
-- **凭证本地加密**：自建服务器地址、账号与加密后的密码仅保存在你的设备本地。
+- **Local Music Library**
+  - Dual-source scanning via Android MediaStore and custom folders (SAF), with configurable short-audio duration filter
+  - Automatic embedded cover art extraction and lyrics loading (`.lrc`, `.lyrics.json`, and embedded tags with UTF-8 / UTF-16 / GBK auto-detection)
+  - Manual editing for song title, artist, album, and custom cover art — preserved across rescans and syncs
+- **Self-Hosted Navidrome / Subsonic Support**
+  - Supports HTTPS and optional local-network HTTP, using standard Token + Salt authentication with credentials encrypted locally via Android Keystore
+  - Remote streaming, automatic cache-on-play, one-tap full offline caching, and configurable cache size limits
+  - Smart local-first deduplication alongside local songs, two-way playlist sync, and favorite (star) sync
+- **Albums & Playlists**
+  - Automatic album aggregation from local song metadata and remote album sync from Navidrome
+  - Create and customize your own albums and playlists
+- **Playback & Audio**
+  - Powered by Media3 (ExoPlayer) with equalizer, bass boost, and virtualizer controls
+  - Landscape car mode and system MediaSession integration
 
 ---
 
-## 系统要求
+## Privacy & Security
 
-- Android 8.0 (API 26) 及以上版本
-
----
-
-## 问题反馈
-
-如遇到 Bug 或有功能建议，欢迎在 [Issues](https://github.com/NolanRose412/YuePlayer/issues) 提交反馈。
+- **Zero Tracking**: The GitHub release build contains no third-party push SDKs, ads, analytics, or developer backend communication.
+- **Minimal Network Access**: Network requests are made only to your own configured Navidrome server and to GitHub Releases when checking for updates.
+- **Local Credential Storage**: Your server URL, username, and encrypted password stay strictly on your device.
 
 ---
 
-## 版权声明
+## Requirements
 
-本软件以闭源形式免费发布，源码不对外开放。详情请参阅 [LICENSE](./LICENSE)。
+- Android 8.0 (API 26) or higher
+
+---
+
+## Feedback
+
+Found a bug or have a feature request? Please open an issue in [Issues](https://github.com/NolanRose412/YuePlayer/issues).
+
+---
+
+## License
+
+This software is distributed free of charge as closed-source binaries. See [LICENSE](./LICENSE) for details.
