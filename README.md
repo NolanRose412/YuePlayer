@@ -47,6 +47,14 @@ Found a bug or have a feature request? Please open an issue in [Issues](https://
 
 ---
 
+## Disclaimer
+
+- This application is completely free, has **no account system, no ads, and no in-app purchases or recharge features**.
+- Please download YuePlayer **only** from official channels (this repository's [GitHub Releases](https://github.com/NolanRose412/YuePlayer/releases) or official app stores). You can verify the official APK using the package name (`com.yue.player`) and the SHA-256 checksum published with each release.
+- The developer assumes **no responsibility or liability** for any loss, damage, privacy breach, malware, or payment dispute caused by APKs downloaded from unofficial sources or tampered with / repackaged by third parties.
+
+---
+
 ## License
 
 This software is distributed free of charge as closed-source binaries. See [LICENSE](./LICENSE) for details.
